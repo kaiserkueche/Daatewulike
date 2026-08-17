@@ -1,0 +1,50 @@
+name: Clicks DE
+
+layoutSetOverrides:
+  symbols: "custom4"  # the "Clicks Symbols" layout, it can be custom3, custom5, etc depending on the order of adding
+
+rows:
+  - letters:
+      - q
+      - w
+      - [e, ë, é, è]
+      - r
+      - t
+      - y
+      - [u, ü]
+      - i
+      - [o, ö, œ]
+      - [p, œ]
+
+  - letters:
+      - [a, ä, æ]
+      - s
+      - d
+      - f
+      - g
+      - h
+      - j
+      - [k, "’"]
+      - l
+      - type: delete
+        attributes: { width: Regular}
+        
+  - letters:
+      - type: shift
+        attributes: { width: Regular}
+      - z
+      - x
+      - c
+      - v
+      - b
+      - n
+      - ["m", ","]
+      - $period
+      - type: enter
+        attributes: { width: Regular}
+
+  - bottom:
+      - $symbols
+      - $action
+      - $space
+      - $symbols

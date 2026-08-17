@@ -1,0 +1,64 @@
+name: Japanese New Stickney
+languages: ja
+imeHint: 12key
+autoShift: false
+attributes: &globalAttrs
+  showPopup: false
+  moreKeyMode: OnlyExplicit
+  useKeySpecShortcut: false
+  style: Normal
+  shiftable: false
+  
+layoutSetOverrides:
+  symbols: "custom4"  # the "Clicks Symbols", depending on how much custom layout you have, it could be custom3, custom5, etc
+
+rows:
+  - letters:
+    - {type: case, normal: "け|c", shifted: ""}
+    - {type: case, normal: "く|b", shifted: "゜|]"}
+    - {type: case, normal: "す|e", shifted: "ひ|m"}
+    - {type: case, normal: "さ|3", shifted: "ふ|n"}
+    - {type: case, normal: "つ|h", shifted: ""}
+    - {type: case, normal: "ぬ|k", shifted: "む|q"}
+    - {type: case, normal: "お|@", shifted: "え|:"}
+    - {type: case, normal: "の|%", shifted: "も|s"}
+    - {type: case, normal: "に|j", shifted: "み|p"}
+    - {type: case, normal: "ね|l", shifted: "め|r"}
+
+  - letters:
+    - {type: case, normal: "は|6", shifted: "や|8"}
+    - {type: case, normal: "か|2", shifted: "そ|~"}
+    - {type: case, normal: "し|d", shifted: "せ|f"}
+    - {type: case, normal: "た|4", shifted: "へ|o"}
+    - {type: case, normal: "て|i", shifted: "ほ|&"}
+    - {type: case, normal: "ら|9", shifted: "れ|y"}
+    - {type: case, normal: ["う|;"], shifted: "る|x"}
+    - {type: case, normal: ["い|_"], shifted: "り|w"}
+    - {type: case, normal: ["゛|[", "ぁ|`"], shifted: "あ|1"}
+    - {type: case, normal: "な|5", shifted: "ま|7"}
+
+  - letters:
+    - {type: case, normal: "よ|^", shifted: "ゆ|u"}
+    - {type: case, normal: "き|a", shifted: "ゐ"}
+    - {type: case, normal: "こ||", shifted: ""}
+    - {type: case, normal: "と|$", shifted: "ゑ"}
+    - {type: case, normal: "ち|g", shifted: "　"}
+    - {type: case, normal: "っ", shifted: "ろ|z"}
+    - {type: case, normal: "ん|/", shifted: "ー|-"}
+    - {type: case, normal: ["、|#","!"], shifted: "を|+"}
+    - {type: case, normal: ["。|,","?"], shifted: "わ|0"}
+    - $space
+    
+  - bottom:
+    - $symbols
+    - type: base
+      spec: "!icon/action_left|!code/action_left"
+      attributes: &repeatable { style: Functional, labelFlags: {}, repeatableEnabled: true }
+    - $action
+    - type: shift
+      attributes: { width: Grow }
+    - $delete
+    - type: base
+      spec: "!icon/action_right|!code/action_right"
+      attributes: *repeatable
+    - $enter
