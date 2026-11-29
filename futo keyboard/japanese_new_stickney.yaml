@@ -1,4 +1,5 @@
-name: Japanese New Stickney
+name: Japanese New Stickney # more info about the layout here: https://esrille.github.io/ibus-hiragana/en/layouts.html#new_stickney
+                            # and the history of developpement (JP) https://shiki.esrille.com/2024/04/new_stickney.html
 languages: ja
 imeHint: 12key
 autoShift: false
