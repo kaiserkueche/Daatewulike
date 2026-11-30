@@ -1,0 +1,111 @@
+name: Clicks Anglisc  # to write with the Anglisc spelling: https://anglisc.miraheze.org/wiki/Anglish_Alphabet
+
+layoutSetOverrides:
+  symbols: "custom4"  # the "Clicks Symbols", depending on how much custom layout you have, it could be custom3, custom5, etc
+
+rows:
+  - letters:
+      - q
+      - [ƿ, w]
+      - e
+      - r
+      - [t, þ]
+      - [y, ȝ]
+      - u
+      - i
+      - o
+      - p
+
+  - letters:
+      - [a, æ]
+      - s
+      - [d, ð]
+      - f
+      - g
+      - h
+      - j
+      - [k, "’"]
+      - l
+      - type: delete
+        attributes: { width: Regular}
+        
+  - letters:
+      - type: shift
+        attributes: { width: Regular}
+      - z
+      - x
+      - c
+      - v
+      - b
+      - n
+      - ["m", ","]
+      - $period
+      - type: enter
+        attributes: { width: Regular}
+
+  - bottom:
+      - $symbols
+      - $action
+      - $space
+      - $symbols
+```
+
+
+```
+name: "Clicks Symbols"
+
+attributes:
+  shiftable: false
+
+rows:
+  - letters:
+      - ["#","&"]
+      - 1
+      - 2
+      - 3
+      - (
+      - )
+      - _
+      # U+2013: "–" EN DASH
+      # U+2014: "—" EM DASH
+      # U+207B: "⁻" SUPERSCRIPT MINUS
+      # U+208B: "₋" SUBSCRIPT MINUS
+      # U+00B7: "·" MIDDLE DOT
+      - ["-", "_", "\u2013", "\u2014", "\u207B", "\u208B", "\u00B7"]
+      # U+207A: "⁺" SUPERSCRIPT PLUS
+      # U+208A: "₊" SUBSCRIPT PLUS
+      - ["+", "\u207A", "\u208A"]
+      - "@"
+
+  - letters:
+      - "*"
+      - 4
+      - 5
+      - 6
+      - /
+      - ":"
+      - ";"
+      - "'"
+      - "\""
+      - type: delete
+        attributes: { width: Regular }
+
+  - letters:
+      - type: shift
+        attributes: { width: Regular }
+      - 7
+      - 8
+      - 9
+      - "%"
+      - "?"
+      - "!"
+      - ","
+      - ["$", "€", "¥", "¢", "£", "₱"]
+      - type: enter
+        attributes: { width: Regular }
+
+  - bottom:
+      - $alphabet
+      - ["0", "!icon/action_switch_language|!code/action_switch_language"]
+      - $space
+      - $alphabet
