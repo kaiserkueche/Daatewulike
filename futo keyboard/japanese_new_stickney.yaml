@@ -40,9 +40,9 @@ rows:
 
   - letters:
     - {type: case, normal: "よ|^", shifted: "ゆ|u"}
-    - {type: case, normal: "き|a", shifted: "ゐ"}
+    - {type: case, normal: "き|a", shifted: ""}
     - {type: case, normal: "こ||", shifted: ""}
-    - {type: case, normal: "と|$", shifted: "ゑ"}
+    - {type: case, normal: "と|$", shifted: ""}
     - {type: case, normal: "ち|g", shifted: "　"}
     - {type: case, normal: "っ", shifted: "ろ|z"}
     - {type: case, normal: "ん|/", shifted: "ー|-"}
